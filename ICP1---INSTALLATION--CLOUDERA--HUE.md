@@ -16,4 +16,8 @@
    3.4. Query the first and last five lines 
         hadoop fs -cat /user/cloudera/icp1/shakespeare.txt | head -n 5
         hadoop fs -cat /user/cloudera/icp1/shakespeare.txt | tail -n 5
+   
+   3.5. Create a new text file, push it to hdfs and append it to merged dataset.
+        hadoop fs -put random_text.txt /user/cloudera/icp1
+        hadoop fs -appendToFile random_text.txt /user/cloudera/icp1/shakespeare.txt
 
