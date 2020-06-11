@@ -1,3 +1,10 @@
+Dear Professor/TA:
+Please refer to the link below for ICP1
+
+https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP1
+
+
+
 1. Download Virtual Box and Cloudera
 
 2. Import Cloudera to Virtual Box and run it
