@@ -3,7 +3,7 @@ Installation/Cloudera / Hue
 # 2. Description: 
 Installation of Cloudera and visualize data with Hue
 # 3. Screenshots and important code snippets:
-* Step-by-Step can be found in this link below:
+Step-by-Step can be found in this link below:
 * https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP1
 # 4. Learnings from the lesson:
 ###  Cloudera
