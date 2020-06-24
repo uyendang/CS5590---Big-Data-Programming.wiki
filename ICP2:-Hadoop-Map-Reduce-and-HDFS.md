@@ -3,7 +3,7 @@ Hadoop MapReduce and Hadoop Distributed File System (HDFS)
 # 2. Description: 
 In this lesson, we are going to discuss about Hadoop MapReduce and Hadoop Distributed File System (HDFS)
 # 3. Screenshots and important code snippets:
-* Step-by-Step can be found in this link below:
+Step-by-Step can be found in this link below:
 * https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP2
 # 4. Learnings from the lesson:
 ## Hadoop
