@@ -13,7 +13,7 @@ Installation of Cloudera and visualize data with Hue
 * In computing,  a virtual machine(VM) is anemulationof a computer  system
 * Virtual machines  are based oncomputer  architectures  and provide functionality of a physical computer. 
 * Their implementations  may involve specialized  hardware, software, or a combination
-## Hadoop Eco-systemSource: 
+## Hadoop Eco-system 
 * A framework that allows for the distributed  processing of large data sets across clusters of computers using simple programming models
 # 5. Limitations:
 * Run on Virtual Machine
