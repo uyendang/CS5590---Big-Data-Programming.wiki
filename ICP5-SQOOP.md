@@ -1,6 +1,6 @@
 # 1.Title: Sqoop
 # 2. Description: Hadoop and SQL Transfer Tool -Sqoop
-# 3. Screenshots and important code snippets
+# 3. Screenshots and important code snippets:
 * Step-byStep can be found in this link below:
 * https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP5
 # 4. Learnings from the lesson
