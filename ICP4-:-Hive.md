@@ -4,7 +4,7 @@ Hive
 * Hadoop Dependent Query Based NoSQL Database Hive
 * Hive is a data warehousing system to store structured data on Hadoop file system and provides an easy query these data by execution Hadoop MapReduce plans. In this exercise we will learn basics of Hive QL.
 # 3. Screenshots and important code snippets:
-* Step-byStep can be found in this link below:
+Step-by-Step can be found in this link below:
 * https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP4
 # 4. Learnings from the lesson:
 ## What is Hive
