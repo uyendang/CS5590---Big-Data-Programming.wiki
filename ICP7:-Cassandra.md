@@ -8,14 +8,6 @@ Step-by-Step can be found in this link below:
 
 * https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP7
 # 4. Learnings from the lesson:
-## Apache Lucene
-* Fast, high performance,  scalable  search/IR  library
-* Open source
-* Initially  developed  by Doug Cutting  (Also  author of Hadoop)
-* Indexing  and Searching
-* Inverted  Index  of documents
-* Provides  advanced  Search options like synonyms, stopwords,  based  on similarity, proximity.
-
 ## Cassandra
 * It is an open source and  developed Database management  systemthat has  the  ability  to handle very  vast  data
 * The  data  can  be distributed  over servers;  the  main  importance  of the Cassandra  is to provide service  which  has  no failure  point
