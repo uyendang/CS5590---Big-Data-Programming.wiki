@@ -11,29 +11,37 @@ PART 1 - HADOOP MAP REDUCE ALGORITHM
 * Part 4: Solr Use Case
   * Bret: https://github.com/brettrecker/CS5590-BDP/wiki/Project-based-Exam-%231
 
+## --Source Code
+https://github.com/jun0405/umkc_2020_big_data_team_1
+
 
 ##  --Technology Used
 * Virtual Box
 * Cloudera
 * Eclipse
 * GitHub
-##  --Learnings from the project
-##  --Issues with the Exam
-##  --
-1. Explain the idea of your project briefly.
+
+## --Explain the idea of your project briefly.
 In this project, I use Eclipse to find Facebook common friends implemented in Map Reduce  on Apache Hadoop.
 
 
-1. Explain the usage of the project in today’s World.
+## --Explain the usage of the project in today’s World.
 This type of project could be used in services such as LinkedIn, Facebook, or any social media platform to find people with common connections. 
-1. Mention the portion of the project clearly which you have worked.
+## --Mention the portion of the project clearly which you have worked.
 I completed part 1 Hadoop Map Reduce 
-1. What challenges you faced during the development process.
-The most difficult part was the algorithm of mapper and reducer.
-1. Explain the milestones of your project and briefly discuss how did you integrate your part with other team member work and what issues you faced e.g. compatibility
+## --What challenges you faced during the development process.
+* The most difficult part was the algorithm of mapper and reducer. 
+* The other difficulty I found was adding new team member 2 days before the due date when we already spitted 4 parts to 4 members and some have completed their parts. 
+## --Explain the milestones of your project and briefly discuss how did you integrate your part with other team member work and what issues you faced e.g. compatibility
+We had 9 days to complete this project. 
+* On 6/24/2020 We divided parts among all team members
+* On 6/30/2020 We set the goal for each individual to complete their parts on this date
+* On 7/1/2020 We planned to do a final check and record videos for our project.
 ##  --Algorithm ??? 
-Mapper???
-Reducer???
+Map
+![](https://github.com/jun0405/umkc_2020_big_data_team_1/blob/master/1.%20Facebook/screenshot/Map.PNG)
+Reducer
+![](https://github.com/jun0405/umkc_2020_big_data_team_1/blob/master/1.%20Facebook/screenshot/Reduce.PNG)
 
  
 
