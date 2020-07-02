@@ -1,28 +1,37 @@
 PART 1 - HADOOP MAP REDUCE ALGORITHM
+# 1. PROJECT DESCRIPTION
+## --Individual Contribution
+* Part 1: Hadoop Map Reduce Algorithm
+  *  Uyen Dang (me): https://github.com/uyendang/CS5590---Big-Data-Programming/wiki/Project-1
+* Part 2: Use Case
+  * Gabriella: https://github.com/gabriellawillis/BigData/wiki/Exam-1---Part-2:-Youtube
+  * Jun: https://github.com/jun0405/umkc_2020_big_data_team_1
+* Part 3: Hive Use Case
+  * Elizabeth: https://github.com/elizabeth-nastoff/Exam-Project-1
+* Part 4: Solr Use Case
+  * Bret: https://github.com/brettrecker/CS5590-BDP/wiki/Project-based-Exam-%231
 
-Github link of team members:
-* Bret: https://github.com/brettrecker/CS5590-BDP/wiki/Project-based-Exam-%231
-* Gabriella: 
-* Elizabeth: https://github.com/elizabeth-nastoff/Exam-Project-1
-* Jun: https://github.com/jun0405/umkc_2020_big_data_team_1
 
+##  --Technology Used
+* Virtual Box
+* Cloudera
+* Eclipse
+* GitHub
+##  --Learnings from the project
+##  --Issues with the Exam
+##  --
 1. Explain the idea of your project briefly.
+In this project, I use Eclipse to find Facebook common friends implemented in Map Reduce  on Apache Hadoop.
+
+
 1. Explain the usage of the project in today’s World.
+This type of project could be used in services such as LinkedIn, Facebook, or any social media platform to find people with common connections. 
 1. Mention the portion of the project clearly which you have worked.
+I completed part 1 Hadoop Map Reduce 
 1. What challenges you faced during the development process.
+The most difficult part was the algorithm of mapper and reducer.
 1. Explain the milestones of your project and briefly discuss how did you integrate your part with other team member work and what issues you faced e.g. compatibility
-
-
-
-
-Part 1 – Facebook Mutual Friend Hadoop Map Reduce
-
-
-# Technology Used
-
-
-
-# Algorithm ??? 
+##  --Algorithm ??? 
 Mapper???
 Reducer???
 
@@ -31,9 +40,11 @@ Reducer???
 
 
 
-  
-# Step by Step
-## ---Step 1: Create a new PROJECT1 directory
+ 
+***
+
+# 2. STEP-BY-STEP
+## ---Step 1: Create a new PROJECT1 directory in Hue
  
 
 ## ---Step 2: Push the input file to HDFS 
@@ -66,7 +77,7 @@ Reducer???
 
 
 
-# REFERENCES:
+# 3. REFERENCES:
 * https://umkc.app.box.com/s/xk4jj0do3p7fa3swx6utcuazx3wny8j8
 
 * https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/tree/master/LAB-1
