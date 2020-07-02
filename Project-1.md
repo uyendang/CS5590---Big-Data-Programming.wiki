@@ -4,12 +4,12 @@ PART 1 - HADOOP MAP REDUCE ALGORITHM
 * Part 1: Hadoop Map Reduce Algorithm
   *  Uyen Dang (me): https://github.com/uyendang/CS5590---Big-Data-Programming/wiki/Project-1
 * Part 2: Use Case
-  * Gabriella: https://github.com/gabriellawillis/BigData/wiki/Exam-1---Part-2:-Youtube
-  * Jun: https://github.com/jun0405/umkc_2020_big_data_team_1
+  * Gabriella Willis: https://github.com/gabriellawillis/BigData/wiki/Exam-1---Part-2:-Youtube
+  * Jun Yang: https://github.com/jun0405/umkc_2020_big_data_team_1
 * Part 3: Hive Use Case
-  * Elizabeth: https://github.com/elizabeth-nastoff/Exam-Project-1
+  * Elizabeth Nastoff: https://github.com/elizabeth-nastoff/Exam-Project-1
 * Part 4: Solr Use Case
-  * Bret: https://github.com/brettrecker/CS5590-BDP/wiki/Project-based-Exam-%231
+  * Brett Recker: https://github.com/brettrecker/CS5590-BDP/wiki/Project-based-Exam-%231
 
 ## --Source Code
 https://github.com/jun0405/umkc_2020_big_data_team_1
