@@ -37,17 +37,11 @@ We had 9 days to complete this project.
 * On 6/24/2020 We divided parts among all team members
 * On 6/30/2020 We set the goal for each individual to complete their parts on this date
 * On 7/1/2020 We planned to do a final check and record videos for our project.
-##  --Algorithm ??? 
-Map
+##  --Algorithm 
+* Map Phase
 ![](https://github.com/jun0405/umkc_2020_big_data_team_1/blob/master/1.%20Facebook/screenshot/Map.PNG)
-Reducer
+* Reduce Phase
 ![](https://github.com/jun0405/umkc_2020_big_data_team_1/blob/master/1.%20Facebook/screenshot/Reduce.PNG)
-
- 
-
-
-
-
  
 ***
 
@@ -82,6 +76,8 @@ Reducer
 ### ![](https://github.com/jun0405/umkc_2020_big_data_team_1/blob/master/1.%20Facebook/screenshot/Step_5a.png)
 ### ![](https://github.com/jun0405/umkc_2020_big_data_team_1/blob/master/1.%20Facebook/screenshot/Step_5b.png)
   
+
+***
 
 
 
