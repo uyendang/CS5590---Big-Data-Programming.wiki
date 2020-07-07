@@ -9,6 +9,7 @@ Apache Spark is a unified analytics engine for big data processing, with built-i
 ***
 
 # 3. Screenshots and important code snippets:
+Source code can be found at: https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP8
 ## a. Spark Programming - Word Count
 * Write a spark program using text data as the input to count number of words
 ![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP8/Screenshots/Part1_MapReduce.png) 
