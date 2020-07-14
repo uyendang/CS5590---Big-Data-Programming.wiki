@@ -28,7 +28,7 @@ I calculated the mean of age group by country name.
 * 2. Write a query to fetch 13th Row in the dataset. 
 ![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP10/Screenshots/PART2_2.PNG)![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP10/Screenshots/PART2_2+.PNG)
 # 4. Learnings from the lesson:
-* What is Data Frame, construct a Data Drame, how to use Data Frame.
+* What is Data Frame, construct a Data Frame, how to use Data Frame.
 * Spark SQL
 
 # 5. Limitations:
