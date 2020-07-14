@@ -18,7 +18,7 @@ Source code can be found at: https://github.com/uyendang/CS5590---Big-Data-Progr
 ![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP10/Screenshots/PART1_5.PNG)
 ## Part – 2 
 1. Apply the basic queries related to Joins and aggregate functions (at least 2)
-![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP10/Screenshots/PART2_1a.PNG)
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP10/Screenshots/PART2_11a.PNG)
 ![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP10/Screenshots/PART2_1b.PNG)
 2. Write a query to fetch 13th Row in the dataset. 
 ![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP10/Screenshots/PART2_2.PNG)![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP10/Screenshots/PART2_2+.PNG)
