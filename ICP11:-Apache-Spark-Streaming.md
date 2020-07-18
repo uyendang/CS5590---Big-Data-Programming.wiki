@@ -4,7 +4,8 @@ Apache Spark Streaming
 * Spark Streaming is an extension of the core Spark API that enables scalable, high-throughput, fault-tolerant stream processing of live data streams.
 * Spark Streaming provides a high-level abstraction called discretized stream or DStream, which represents a continuous stream of data.
 # 3. Screenshots and important code snippets:
-Source code can be found at: https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP11
+* Source code can be found at: https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP11
+* YouTube link: https://www.youtube.com/watch?v=CFZ_7TshiH0&feature=youtu.be
 ## **a. Spark Streaming using Log File Generator:**
 * file.py --- Log files are generated
 ![Log files are generated](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP11/Screenshots/Part1-Create%20log%20files.PNG)
