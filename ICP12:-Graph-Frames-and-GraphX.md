@@ -5,8 +5,7 @@ Distributed Collection of Data
 
 
 # 3. Screenshots and important code snippets:
-Step-by-Step can be found in this link below:
-* https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP12
+Source code can be found in this link below: https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP12
 
 
 1. Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.
