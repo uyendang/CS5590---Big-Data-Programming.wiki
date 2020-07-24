@@ -9,7 +9,8 @@ Distributed Collection of Data
 ***
 
 # 3. Screenshots and important code snippets:
-Source code can be found at: https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP13
+* Source code can be found at: https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP13
+* Video explanation can be found at : https://youtu.be/KLCcZ4995NE
 ## a. Spark Programming - Word Count
 **1.  Import the dataset as a csv file and create data framesdirectly on import than create graph out of the data frame created.**
 
