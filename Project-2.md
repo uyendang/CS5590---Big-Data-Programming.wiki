@@ -41,15 +41,17 @@ We had 9 days to complete this project.
 ***
 
 # 2. Twitter Spark Streaming 
-## ---Step 1: Create a Twitter account and gather credential infomation.
+## ---Step 1: Create a Twitter account and gather credential information.
 * api_key = "P5rwBhOL39Elrk1ayT4IduXKO"
 * api_secret = "Nv41Bivx4dljOu0dRUhHadua3NCVJV503Bi79pRZAgefPD92bO"
 * access_token = "1173013963199733760-vEOSnP17ebk0aTtxD7M0BBZap5JxqK"
 * access_token_secret = "qACOxdyRrHnh5u9abi6LC9NiwcQUZ9ODFrBRcJQpjJv0G"
 
-
-  
-
+## ---Step 2: StreamingTweets.py
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/Project_2/3.%20Spark%20Streaming%20Task/Screenshots/StreamingTweets.PNG)
+ 
+## ---Step 3: WordCount.py 
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/Project_2/3.%20Spark%20Streaming%20Task/Screenshots/WordCount.PNG)
 ***
 
 
