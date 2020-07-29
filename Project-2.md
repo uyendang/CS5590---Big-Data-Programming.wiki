@@ -9,7 +9,7 @@ PART 4 - SPARK STREAMING SPARK
 * Part 3: Spark Streaming Task
   * Uyen Dang: https://github.com/uyendang/CS5590---Big-Data-Programming/wiki/Project-2
 * Part 4: Spark GraphX Task
-  * Brett Recker: 
+  * Brett Recker: https://github.com/brettrecker/CS5590-BDP/wiki/Project-based-Exam-%232
 ## --Source Code
 
 
