@@ -7,7 +7,7 @@ PART 4 - SPARK STREAMING SPARK
   * Elizabeth Nastoff:
   * Jun Yang: https://github.com/jun0405/CS490/wiki/Lab-2
 * Part 3: Spark Streaming Task
-  * Uyen Dang: 
+  * Uyen Dang: https://github.com/uyendang/CS5590---Big-Data-Programming/wiki/Project-2
 * Part 4: Spark GraphX Task
   * Brett Recker: 
 ## --Source Code
