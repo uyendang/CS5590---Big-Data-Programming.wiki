@@ -52,6 +52,16 @@ We had 9 days to complete this project.
  
 ## ---Step 3: WordCount.py 
 ![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/Project_2/3.%20Spark%20Streaming%20Task/Screenshots/WordCount.PNG)
+
+## ---Step 4: Tweets that are being streamed and extracted 
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/Project_2/3.%20Spark%20Streaming%20Task/Screenshots/Tweets.PNG)
+
+## ---Step 5: Work Count is performed on Twitter Streaming Data
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/Project_2/3.%20Spark%20Streaming%20Task/Screenshots/A1.PNG)
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/Project_2/3.%20Spark%20Streaming%20Task/Screenshots/A2.PNG)
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/Project_2/3.%20Spark%20Streaming%20Task/Screenshots/A3.PNG)
+
+
 ***
 
 
