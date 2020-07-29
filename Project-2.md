@@ -1,4 +1,4 @@
-PART 4 - SPARK STREAMING SPARK
+PART 3  - SPARK STREAMING SPARK
 # 1. PROJECT DESCRIPTION
 ## --Individual Contribution
 * Part 1: Hadoop Map Reduce Spark - Finding Facebook Common Friends
@@ -14,7 +14,7 @@ PART 4 - SPARK STREAMING SPARK
 * https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/Project_2
 
 
-
+3
 ##  --Technology Used
 * GitHub
 * Twitter Developer 
