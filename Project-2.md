@@ -2,7 +2,7 @@ PART 3  - SPARK STREAMING SPARK
 # 1. PROJECT DESCRIPTION
 ## --Individual Contribution
 * Part 1: Hadoop Map Reduce Spark - Finding Facebook Common Friends
-  * Gabriella Willis:
+  * Gabriella Willis: https://github.com/gabriellawillis/BigData/wiki/Exam-2-Part-1:-Facebook-Friends
 * Part 2: Spark Data Frame
   * Elizabeth Nastoff:
   * Jun Yang: https://github.com/jun0405/CS490/wiki/Lab-2
