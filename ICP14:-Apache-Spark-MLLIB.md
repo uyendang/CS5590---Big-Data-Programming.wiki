@@ -13,7 +13,7 @@ Apache SparkMLIB
 
 # 3. Screenshots and important code snippets:
 * Source code can be found at: https://github.com/uyendang/CS5590---Big-Data-Programming/tree/master/ICP14
-* Video explanation can be found at : https://youtu.be/KLCcZ4995NE
+* Video explanation can be found at : https://youtu.be/f7Dv2MtwtNg
 ## 1. Classification:
 * a.Naïve Bayes
 ![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP14/ScreenShots/NaiveBayes_2_2.PNG)
