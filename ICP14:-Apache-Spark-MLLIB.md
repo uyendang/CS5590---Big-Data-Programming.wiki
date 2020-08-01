@@ -17,6 +17,8 @@ Apache SparkMLIB
 ## 1. Classification:
 * a.Naïve Bayes
 * b.Decision Tree
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP14/ScreenShots/DecisionTree_1.PNG)
+![](https://github.com/uyendang/CS5590---Big-Data-Programming/blob/master/ICP14/ScreenShots/DecisionTree_2_2.PNG)
 * c.Random Forest
 ## 2. Clustering:
 * a.KMeans
